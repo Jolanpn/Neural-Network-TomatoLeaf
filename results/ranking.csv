@@ -1,0 +1,2 @@
+,model,test_accuracy,test_macro_F1,trainable_params,epochs_run
+1,t1_baseline_cnn,0.857,0.8562,3305930,10
