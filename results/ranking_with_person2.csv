@@ -1,0 +1,6 @@
+,model,test_accuracy,test_macro_F1
+1,t4_bn_dropout_cnn,0.921,0.9207
+2,t2_se_cnn,0.902,0.9019
+3,t3_cbam_cnn,0.9,0.8998
+4,t1_baseline_cnn,0.876,0.8775
+5,t5_augmented_cnn,0.821,0.8149
